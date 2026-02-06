@@ -6,4 +6,4 @@ Frontend Mentor challenge.
 ### What I learned
 - Semantic HTML
 - CSS layout and spacing
-- Responsive design using media queries
+
