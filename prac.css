@@ -1,0 +1,44 @@
+body{
+    background-color: hsl(30, 54%, 90%);
+     font-family: 'Outfit', sans-serif;
+}
+
+.card{
+    background-color: white;
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 16px;
+}
+img{
+    width: 100%;
+    border-radius: 12px;
+}
+
+
+.Preparation{
+    background-color: hsl(330, 71%, 93%);
+    border-radius: 6px;
+}
+h1{
+      font-family: 'Young Serif', serif;
+}
+h2{ margin-top: 30px;
+    color:  hsl(14, 45%, 36%);
+ font-family: 'Young Serif', serif;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+td:last-child{
+    color: hsl(14, 45%, 36%);
+    font-weight: 600;
+}
+
